@@ -1,4 +1,4 @@
-# AI Bot (XPLANET.AI) Service Agreement
+AI Bot (XPLANET.AI) Service Agreement
 
 This document sets forth the terms under which you may make use of the AI Bot, a service provided by XPLANET.AI. By utilizing the bot, you consent to adhere to this agreement.
 
