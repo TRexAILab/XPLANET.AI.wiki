@@ -1,4 +1,4 @@
-# XPLANET.AI Privacy Policy
+XPLANET.AI Privacy Policy
 
 At XPLANET.AI, we deeply value your privacy and understand the importance of protecting your personal information. This Privacy Policy is designed to inform you about how we handle your data with the utmost care and respect.
 
