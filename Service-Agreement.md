@@ -1,6 +1,6 @@
 # AI Bot (XPLANET.AI) Service Agreement
 
-### This document sets forth the terms under which you may make use of the AI Bot, a service provided by XPLANET.AI. By utilizing the bot, you consent to adhere to this agreement.
+This document sets forth the terms under which you may make use of the AI Bot, a service provided by XPLANET.AI. By utilizing the bot, you consent to adhere to this agreement.
 
 1. The AI Bot is offered "as-is" by XPLANET.AI, devoid of any form of warranty or guarantee. We do not assure the bot's precision or dependability and maintain the right to alter or discontinue the service without prior notification.
 
