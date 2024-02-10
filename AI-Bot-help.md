@@ -9,8 +9,7 @@ Discover the power of artificial intelligence tools. Generate content, optimize 
 - Server owners can distribute credits from their balance to users by role.
 - Join our affiliate program for Discord servers and users. 
 
-
-Commands for users:
+### Commands for users:
 
 `/chatgpt`
 A conversation with ChatGPT. 
@@ -60,8 +59,7 @@ Choose and purchase a plan.
 `/affiliate program for user`
 Information about the affiliate program.
 
-
-Commands for the admin:
+### Commands for the admin:
 
 `affiliate program for server` 
 Information about the affiliate program.
