@@ -11,6 +11,7 @@
 - Users can send their credits to other users.
 - Server owners can distribute their credits to users of their server by role.
 - A profitable affiliate program for Discord servers and users.
+- Payment for the service with BTC, ETH, LTC, USDT, USDC, TUSD and other cryptocurrencies soon.
 
 🕹️ With AI Bot, you will be able to explore the world in a new way and increase your productivity in art, design, content creation, marketing, business, gaming, programming, crypto and solving other everyday tasks.
 
