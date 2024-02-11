@@ -1,4 +1,4 @@
-👑 LEARN HOW TO USE AI TOOLS! 🚀 AI Bot with a free trial period for using ChatGPT and Image Generation! 💎 News, reviews, guides, use cases and much more from the world of AI!
+👑 LEARN HOW TO USE AI TOOLS! 🚀 All-in-One AI Bot with a free trial period for using ChatGPT and Image Generation! 💎 News, reviews, guides, use cases and much more from the world of AI! ⭐ Payment with crypto! 
 
 🌐 XPLANET.AI opens up for you the amazing possibilities of artificial intelligence. We provide AI tools and guides to help you learn how to use this technology to achieve maximum productivity!
 
