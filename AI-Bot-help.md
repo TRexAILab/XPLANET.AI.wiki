@@ -9,7 +9,7 @@ Discover the power of artificial intelligence tools. Generate content, optimize 
 - Server owners can distribute credits from their balance to users by role.
 - Join our affiliate program for Discord servers and users. 
 
-### Commands for users:
+### Commands for users:  
 
 `/chatgpt`
 A conversation with ChatGPT. 
@@ -18,6 +18,9 @@ Chat, ask, find out and explore with the excellent virtual assistant from OpenAI
 `/private chatgpt`
 A private conversation with ChatGPT.
 Chat, ask, find out and explore with an excellent virtual assistant from OpenAI in private.
+
+`/gpts`
+Interaction with multimodal GPT-4 and GPTs models.
 
 `/settings`
 Changing the ChatGPT settings.
@@ -35,6 +38,10 @@ Generate several images from a single prompt, followed by the ability to edit th
 Image generation from text, advanced usage.
 Complex image generation with many options. It can be used in DM.
 
+`/faceswap`
+Replacing the face in the image.
+There should be only one face on each image. It can be used in DM.
+
 `/reimage`
 Image editing with various options.
 It can be used in DM.
@@ -47,7 +54,7 @@ It can be used in DM.
 Make a mix based on your images.
 It can be used in DM.
 
-`/user balance`
+`/balance`
 The user's credit balance and recent debits.
 
 `/send user credits`
@@ -59,10 +66,10 @@ Choose and purchase a plan.
 `/affiliate program for user`
 Information about the affiliate program.
 
-### Commands for the admin:
-
 `affiliate program for server` 
 Information about the affiliate program.
+
+### Commands for the admin:
 
 `/admin`
 Only for server owners!
