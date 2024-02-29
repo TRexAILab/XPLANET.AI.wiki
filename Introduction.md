@@ -4,7 +4,7 @@
 
 🌐 XPLANET.AI opens up for you the amazing possibilities of artificial intelligence. We provide AI tools and guides to help you learn how to use this technology to achieve maximum productivity!
 
-👾 AI Bot is designed for easy and convenient use of AI tools such as ChatGPT-4, GPTs, DALL·E 3, Mj, Stable Diffusion, FaceSwap, AI editor and others.
+👾 AI Bot is designed for easy and convenient use of AI tools such as ChatGPT-4, GPTs, DALL·E 3, Ximage, Stable Diffusion, FaceSwap, AI editor and others.
 
 ⚡ Features of the AI Bot:
 - All new users receive free credits to test the AI Bot’s capabilities without purchasing a plan.
@@ -27,7 +27,7 @@ Discord Server https://discord.gg/e4UKPgjkMJ
 
 Invite Bot https://discord.com/oauth2/authorize?client_id=1210181758453022780&permissions=49468963028817&scope=applications.commands+bot
 
-/imagine with Mj (Sharing Imagine and ChatGPT-4)
+/imagine with Ximage (Sharing Imagine and ChatGPT-4)
 
 ![](https://i.imgur.com/tAR41eX.png)
 
