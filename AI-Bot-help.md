@@ -30,7 +30,7 @@ Choose the GPT model, assistant role, and other advanced ChatGPT settings.
 Image generation from text, easy to use. 
 Generate images simply with one of the best generative model from OpenAI. It can be used in DM.
 
-`/imagine with mj`
+`/imagine with ximage`
 Image generation from text, excellent results.
 Generate several images from a single prompt, followed by the ability to edit the result. It can be used in DM.
 
