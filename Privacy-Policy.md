@@ -13,7 +13,6 @@ At XPLANET.AI, we deeply value your privacy and understand the importance of pro
 - Channel IDs (For configuring commands specific to channels)
 - Role IDs (For configuring commands specific to roles)
 - Message IDs (For functionalities such as role menus, reaction roles, verification via reactions)
-- Any content provided by the user, which may include texts, images, voice, sounds and videos
 
 4. We hold onto your information only as long as needed to fulfill the services you've requested. We safeguard your data against unauthorized access, disclosure, or misuse through reasonable security measures.
 
