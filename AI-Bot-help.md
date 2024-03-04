@@ -1,4 +1,4 @@
-AI Bot is designed for easy and convenient use of AI tools such as ChatGPT, GPTs, DALL·E 3, Mj, Stable Diffusion and others.
+AI Bot is designed for easy and convenient use of AI tools such as ChatGPT, GPTs, DALL·E 3, Ximage, Stable Diffusion and others.
 
 Discover the power of artificial intelligence tools. Generate content, optimize tasks, increase productivity, and achieve more with advanced AI-based solutions. 
 
