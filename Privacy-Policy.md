@@ -16,7 +16,7 @@ We (the app developers) deeply value your privacy and understand the importance 
 
 4. Any content provided by the user is stored in the Discord software, as well as, depending on the use of application functions, in services that provide their APIs to ensure the smooth operation of the application, such as OpenAI, Stability AI, Leonardo Interactive, in accordance with their Terms of Service and Privacy Policy. The content received by these services is not identified with the user.
 
-5. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures.
+5. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures and adhering to the Terms of Service and Privacy Policy of Discord.
 
 6. Please note that our platform may contain links to third-party websites that we do not control, and therefore cannot be responsible for their privacy policies.
 
