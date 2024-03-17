@@ -14,7 +14,7 @@ We (the app developers) deeply value your privacy and understand the importance 
 - Role IDs (For configuring commands specific to roles)
 - Message IDs (For functionalities such as role menus, reaction roles, verification via reactions)
 
-4. Any content provided by the user is stored only within the Discord software and services that provide their APIs to ensure the smooth operation of the application, such as OpenAI, Stability AI, Leonardo Interactive, in accordance with their Terms of Service and Privacy Policy.
+4. Any content provided by the user is stored in the Discord software, as well as, depending on the use of application functions, in services that provide their APIs to ensure the smooth operation of the application, such as OpenAI, Stability AI, Leonardo Interactive, in accordance with their Terms of Service and Privacy Policy. The content received by these services is not identified with the user.
 
 5. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures.
 
