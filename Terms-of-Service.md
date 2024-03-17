@@ -11,7 +11,7 @@ This document sets out the Terms of Service under which you are allowed to use t
 - Attempts to reverse engineer, modify, or misuse the application or its technology are prohibited.
 - Using the application to send unsolicited emails, malware or other malicious content is prohibited.
 - Using the app to create NSFW content is prohibited.
-- You must comply with all existing laws and regulations in your jurisdiction.
+- You must comply with all existing laws of the jurisdictions where Discord (priority), OpenAI, Stability AI, Leonardo Interactive are located.
 
 3. XPLANET.AI reserves the right to block users' access to the application without prior notice, especially in case of violation of these Terms of Service or if the user demonstrates offensive or harmful behavior.
 
