@@ -1,12 +1,12 @@
 Privacy Policy
 
-In XPLANET.AI, we deeply value your privacy and understand the importance of protecting your personal information. This Privacy Policy is intended to inform you about how we process your data with the utmost care and respect.
+We (the app developers) deeply value your privacy and understand the importance of protecting your personal information. This Privacy Policy is intended to inform you about how we process your data with the utmost care and respect.
 
 1. We request personal information only when it is necessary to provide you with our services. We collect this information in an honest and transparent manner, with your explicit consent and understanding of its use.
 
 2. Your personal data is never sold or shared with third parties for advertising or marketing purposes. We share your identifying information only in accordance with legal obligations.
 
-3. XPLANET.AI services collect the following information to ensure the smooth operation of the application:
+3. We collect the following information to ensure the smooth operation of the application:
 
 - User IDs (To associate you and your server members with your configurations)
 - Server IDs (Stored under specific conditions for preferences like language, server settings for moderation and leveling bots)
