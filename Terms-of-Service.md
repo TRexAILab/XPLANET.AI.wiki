@@ -17,9 +17,9 @@ This document sets out the Terms of Service under which you are allowed to use t
 
 4. XPLANET.AI is not responsible for any damages, losses or legal problems that may arise as a result of using the application. You use the app at your own risk.
 
-5. By starting to use the application, you confirm that you have read and accepted the Terms of Services and Privacy Policies of Discord, OpenAI, Stability AI, Leonardo Interactive.
+5. By starting to use the application, you confirm that you have read and accepted the Terms of Service of Discord, OpenAI, Stability AI, Leonardo Interactive.
 
-6. 
+6. In addition to the free functions of the application, there are functions that require the use of "credits". Refunds can only be provided upon request, within 14 days from the date of purchase of the "credits". We reserve the right to refund any amount of "credits" at our discretion, and we also reserve the right to reject any refund request. The owner of the application/server has the right to add or remove "credits" at any time and for any reason. The owner undertakes to warn users at least 1 month in advance before any action is taken to cancel the "credits", except in cases of misuse.
 
 7. These Terms of Service may be updated at any time without prior notice. By continuing to use the app after such updates, you agree to the revised terms.
 
