@@ -45,8 +45,8 @@ Discover the power of artificial intelligence tools. Generate content,  optimize
 
 `distribute credits` Distribute credits to users according to the selected role.
 
-Website https://xplanet.ai/ 
-Help https://github.com/TRexAILab/XPLANET.AI/wiki/
-Invite Bot https://discord.com/oauth2/authorize?client_id=1219661696348717098&permissions=40667438382672&scope=bot+applications.commands
-Terms of Service https://github.com/TRexAILab/XPLANET.AI/wiki/Terms-of-Service
-Privacy Policy https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy
+[Website](https://xplanet.ai/)
+[Discord Server](https://discord.gg/e4UKPgjkMJ)
+[Help](https://github.com/TRexAILab/XPLANET.AI/wiki/)
+[Terms of Service](https://github.com/TRexAILab/XPLANET.AI/wiki/Terms-of-Service)
+[Privacy Policy](https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy)
