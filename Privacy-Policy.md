@@ -14,12 +14,12 @@ We (the app developers) deeply value your privacy and understand the importance 
 - Role IDs (For configuring commands specific to roles)
 - Message IDs (For functionalities such as role menus, reaction roles, verification via reactions)
 
-4. Any content provided by the user is stored in the Discord software, as well as, depending on the use of application functions, in services that provide their APIs to ensure the smooth operation of the application, such as OpenAI, Stability AI, Leonardo Interactive, in accordance with their Terms of Service and Privacy Policy. The content received by these services is not identified with the user.
+4. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures and adhering to the Terms of Service and Privacy Policy of Discord.
 
-5. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures and adhering to the Terms of Service and Privacy Policy of Discord.
+5. Any content provided by the user to the application is stored in the Discord service, as well as, depending on the use of application functions, in services that provide their APIs to ensure the smooth operation of the application, such as OpenAI, Leonardo.Ai, in accordance with their Terms of Service and Privacy Policy. Content received by OpenAI services, Leonardo.Ai , is not identified with the user.
 
 6. Please note that our platform may contain links to third-party websites that we do not control, and therefore cannot be responsible for their privacy policies.
 
-7. You have the option to withhold certain information, although this may limit your access to the services or features that we offer. To disable the collection of your personal information by the application, use the `/block bot` command or contact support.
+7. You can block the application, although this will limit your access to the services or functions that we offer. To disable the collection of your personal information by the application, use the command `/block bot` or contact support.
 
 8. If you have any questions or concerns about our privacy policy, we recommend that you contact us at `onthexplanet@gmail.com` . We strive to solve your problems.
