@@ -8,11 +8,11 @@ We (the app developers) deeply value your privacy and understand the importance 
 
 3. We collect the following information to ensure the smooth operation of the application:
 
-- User IDs (To associate you and your server members with your configurations)
-- Server IDs (Stored under specific conditions for preferences like language, server settings for moderation and leveling bots)
-- Channel IDs (For configuring commands specific to channels)
-- Role IDs (For configuring commands specific to roles)
-- Message IDs (For functionalities such as role menus, reaction roles, verification via reactions)
+- User IDs (To identify the user with its settings.)
+- Server IDs (To identify the server with its settings.)
+- Channel IDs (To set up channel-specific commands.)
+- Role IDs (To set up role-specific commands.)
+- Message IDs (To associate the generated content with the user.)
 
 4. We only store your information for as long as it is necessary to provide the services you have requested. We protect your data from unauthorized access, disclosure or misuse by using reasonable security measures and adhering to the Terms of Service and Privacy Policy of Discord.
 
