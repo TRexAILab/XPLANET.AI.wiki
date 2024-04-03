@@ -20,7 +20,7 @@ This document sets out the Terms of Service under which you are allowed to use t
 
 5. We are not responsible for any damages, losses or legal problems that may arise as a result of using the application. You use the app at your own risk.
 
-6. In addition to the free features of the application, there are functions that require the use of "credits" that the user can receive for their activity on the server or purchase. Refunds can only be provided upon request, within 14 days from the date of purchase of the "credits". We reserve the right to refund any amount of "credits" at our discretion, and we also reserve the right to reject any refund request. The owner of the application/server has the right to add or remove "credits" at any time and for any reason. The owner undertakes to warn users at least 1 month in advance before any action is taken to cancel the "credits", except in cases of misuse.
+6. Each user receives a certain amount of "credits" for free to use the application. The user can receive additional "credits" for their activity on the server or purchase them. Refunds after the purchase of "credits" are possible only upon request, within 14 days from the date of purchase. We reserve the right to refund any amount of "credits" at our discretion, and we also reserve the right to reject any refund request. The owner of the application/server has the right to add or remove "credits" at any time and for any reason. The owner undertakes to warn users at least 1 month before any action is taken to cancel the "credits", except in cases of misuse.
 
 7. These Terms of Service may be updated at any time without prior notice. By continuing to use the app after such updates, you agree to the revised terms.
 
