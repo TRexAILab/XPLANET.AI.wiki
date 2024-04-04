@@ -1,5 +1,3 @@
-### Terms of Service
-
 Version Effective Date: April 4, 2024
 
 These Terms of Service (the “Agreement”) explain what rights you have with respect to images, texts, sounds, videos and other assets which you might generate with the Application, or prompts you might enter into the Application (the “Assets”), your use of the Application, and other important topics like arbitration. Please read it carefully. Our privacy policy outlines how we handle your data [here](https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy).
