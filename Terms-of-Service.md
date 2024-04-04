@@ -26,7 +26,7 @@ We try to make its Application PG-13 and family friendly, but the Assets are gen
 
 ### 3. Your Information
 
-By using the Application, You may provide Us with personal information like User ID, image/audio/video outputs, and text prompts that You enter, or sample image/audio/video that You upload to the Application. Our privacy policy can be found [here](https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy).
+By using the Application, You may provide Us with personal information like username, user id, avatar, banner, image/audio/video outputs, and text prompts that You enter, or sample image/audio/video that You upload to the Application. Our privacy policy can be found [here](https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy).
 
 ### 4. Content Rights
 
