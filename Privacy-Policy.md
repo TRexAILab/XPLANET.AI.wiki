@@ -85,7 +85,7 @@ You are advised to review this Privacy Policy periodically for any changes. Chan
 
 ### 6. Information About Local Privacy Laws and Your Rights
 
-We comply with various local laws, such as the European Union's General Data Protection Regulation (GDP), the Brazilian Personal Data Protection Act (LGPD) and the California Consumer Protection Act (CCPA).
+We are committed to complying with all applicable privacy laws and regulations, including the European Union's General Data Protection Regulations (GDPR) and the ePrivacy Directive, the UK's General Data Protection Regulations, the Brazilian Consumer Protection Act (LGPD), the California Consumer Protection Act (CCPA), and the California Law on Human Rights the Right to Privacy (CPRA).
 
 Additionally You have the following data protection rights:
 - Right of access to your personal data
