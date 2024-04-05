@@ -101,3 +101,5 @@ If you have any questions about these rights or wish to exercise control over yo
 ### 7. Contact Us
 
 If you have any questions about this Policy, or would otherwise like to exercise your rights under this Policy or applicable law, you can contact us at [onthexplanet@gmail.com](mailto:onthexplanet@gmail.com).
+
+If you have any questions about security or any other, you can contact us at [onthexplanet@gmail.com](mailto:onthexplanet@gmail.com) or on the [support server](https://discord.com/invite/e4UKPgjkMJ).
