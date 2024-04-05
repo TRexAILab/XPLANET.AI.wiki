@@ -17,13 +17,13 @@ As used in this Policy, “Personal data” means any information that relates t
 **2.1 Personal Data**
 
 While interacting with the Service, You may provide certain personally identifiable information that could be used to contact or identify You. Personally identifiable information may include, but is not limited to:
-- username (Discord)
-- user id (Discord)
-- avatar (Discord)
-- banner (Discord)
-- content uploaded to the Application
-- IP address (when visiting the website)
-- cookies (when visiting the website)
+- your Discord username
+- your Discord user id
+- your Discord avatar
+- your Discord banner
+- content that you upload to the Application
+- your IP address when you visit the Website
+- cookies when you visit a Website
 - other data that you elect to send to Service
 
 **2.2 Use of Your Personal Data**
@@ -36,6 +36,8 @@ We may use Personal Data for the following purposes:
 - To manage Your requests: To attend and manage Your requests to Us.
 - For other purposes: We may use Your information for other purposes, such as data analysis, identifying usage trends and to evaluate and improve our Service, products, services, marketing and your experience.
 
+We do not use your personal data to provide you with advertising services, and we require our Service Provider to comply with this.
+
 **2.3 Sharing of Your Personal Data**
 
 We may share Your personal information in the following situations:
@@ -44,9 +46,10 @@ We may share Your personal information in the following situations:
 - With Law Enforcement: Under certain circumstances, We may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency). To the extent we receive a request from Law Enforcement for Your personal data, we will promptly notify You and provide You with a copy of the request, unless we are legally prohibited from doing so.
 - With Other Parties in order to: Comply with a legal obligation; Protect and defend the rights or property of the Company; Prevent or investigate possible wrongdoing in connection with the Service; Protect the personal safety of Users of the Service or the public; Protect against legal liability.
 
-**2.4 Retention of Your Personal Data**
+**2.4 Storing of Your Personal Data**
 
 We will only store your personal data for as long as it is necessary for the purposes set out in this Privacy Policy. We will store and use your personal data to the extent necessary to fulfill our legal obligations (for example, if we are required to store your data in accordance with applicable law), resolve disputes and ensure compliance with our legal agreements and policies.
+
 We also store usage data for internal analysis purposes. Usage data is generally stored for a shorter period of time, except in cases where this data is used to enhance security or improve the functionality of our Service, or when we are legally required to store this data for a longer period of time. 
 
 **2.5 Transfer of Your Personal Data**
