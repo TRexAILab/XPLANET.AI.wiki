@@ -30,6 +30,9 @@ _“AI will not be able to replace people in the workplace, but people who will 
 [Terms of Service](https://github.com/TRexAILab/XPLANET.AI/wiki/Terms-of-Service)
 [Privacy Policy](https://github.com/TRexAILab/XPLANET.AI/wiki/Privacy-Policy)
 
+Multimodal GPT-4 with imagine, code interpreter, browsing. Upload: text, code, PDF, images, voice.
+![](https://i.imgur.com/9qOo2oo.png) 
+
 A unique experience of using ChatGPT and generating images in one window.
 ![](https://i.imgur.com/lPvYsH4.png)
 
