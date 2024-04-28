@@ -23,6 +23,7 @@ _“AI will not be able to replace people in the workplace, but people who will 
 ✅ Join the fastest growing community of AI enthusiasts and developers with XPLANET.AI
 
 [Website](https://xplanet.ai/)
+[Invite Bot](https://discord.com/oauth2/authorize?client_id=1219661696348717098&permissions=40667471806016&scope=applications.commands+bot)
 [Discord Server](https://discord.gg/e4UKPgjkMJ)
 [Help](https://github.com/TRexAILab/XPLANET.AI/wiki/)
 [Terms of Service](https://github.com/TRexAILab/XPLANET.AI/wiki/Terms-of-Service)
