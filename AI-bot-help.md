@@ -10,17 +10,19 @@ Discover the power of artificial intelligence tools. Generate content,  optimize
 - Join our affiliate program for Discord servers and users.
 
 ### Commands for users:
+`/vote` Vote and get free credits.
+
 `/chatgpt` A conversation with ChatGPT. Chat, ask, find out and explore with the excellent virtual assistant from OpenAI.
 
 `/private chatgpt` A private conversation with ChatGPT. Chat, ask, find out and explore with an excellent virtual assistant from OpenAI in private.
 
-`/gpts` Interaction with multimodal GPT-4 and GPTs models.
+`/gpt-4` Interaction with multimodal GPT-4 and GPTs models.
 
-`/settings chatgpt` Changing the ChatGPT settings. Choose the GPT model, assistant role, and other advanced ChatGPT settings.
+`/settings` Changing the ChatGPT settings. Choose the GPT model, assistant role, and other advanced ChatGPT settings.
 
-`/imagine with dall-e_3` Image generation from text, easy to use. Generate images simply with one of the best generative model from OpenAI. It can be used in DM.
+`/dall-e 3` Image generation from text, easy to use. Generate images simply with one of the best generative model from OpenAI. It can be used in DM.
 
-`/imagine with xi` Image generation from text, excellent results. Generate several images from a single prompt, followed by the ability to edit the result. It can be used in DM.
+`/imagine` Image generation from text, excellent results. Generate several images from a single prompt, followed by the ability to edit the result. It can be used in DM.
 
 `/balance` The user's credit balance and recent debits.
 
@@ -28,14 +30,14 @@ Discover the power of artificial intelligence tools. Generate content,  optimize
 
 `/premium` Choose and purchase a plan.
 
-`/affiliate program` for user Information about the affiliate program.
+`/affiliate program for user` Information about the affiliate program.
 
-`/affiliate program` for server Information about the affiliate program.
+`/affiliate program for server` Information about the affiliate program.
 
 ### Commands for the admin:
 `/admin` Only for server owners!
 
-->command Select a command from the list.
+`->command` Select a command from the list.
 
 `ban` Ban a user in the bot.
 
