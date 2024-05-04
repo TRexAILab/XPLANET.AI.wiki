@@ -9,6 +9,7 @@
 > - Invite the Xi Bot to your server.
 > 
 > **Commands for users:**
+>
 > `/vote` Vote and get free credits.
 > 
 > `/chatgpt` A conversation with ChatGPT. Chat, ask, find out and explore with the excellent virtual assistant from OpenAI.
@@ -32,6 +33,7 @@
 > `/affiliate program` Information about the affiliate program.
 > 
 > **Commands for the admin:**
+>
 > `/admin` Only for server owners!
 > 
 > `->command` Select a command from the list.
