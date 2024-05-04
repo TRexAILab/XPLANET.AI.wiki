@@ -41,6 +41,7 @@ Choose different image styles.
 ![](https://i.imgur.com/9Uk6LVW.png)
 
 Generation of photorealistic images.
+
 ![](https://i.imgur.com/vVmj6Tw.png)
 
 Excellent results even with a short prompt. Various options for working with the image.
