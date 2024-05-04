@@ -2,11 +2,11 @@
 > 
 > Discover the power of AI tools. Create code, art, content; optimize tasks, increase productivity and achieve more with advanced AI-based solutions.
 > 
-> - To receive the first free credits, you must be a verified member of the XPLANET.AI server. https://discord.com/channels/1175363464244514856/1175363464978518092/1202829253293383690
+> - To receive the first free credits, you must be a verified member of the XPLANET.AI server. 
 > - You can use Xi Bot for free. Use the `/vote` command to get credits for free.
-> - Use the bot only on authorized channels #🤖┃xi-bot-chat .
-> - Check out the information about the cases on the use of AI tools #🎯┃use-cases-and-prompts .
-> - Invite the Xi Bot to your server @Xi Bot#2122 .
+> - Use the bot only on authorized channels.
+> - Check out the information about the cases on the use of AI tools.
+> - Invite the Xi Bot to your server.
 > 
 > **Commands for users:**
 > `/vote` Vote and get free credits.
