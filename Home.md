@@ -1,6 +1,6 @@
 ![](https://i.imgur.com/4ulBcqD.png)
 
-👑 AI for research, art, coding and more. Increase your productivity with our all-in-one AI assistant. Explore AI tools, use cases, review and news on our server.
+👑 AI for research, art, coding and more. Boost productivity with an all-in-one AI assistant. Create easily using a text prompt. Explore AI tools, use cases, review and news on our server.
 
 🚀 XPLANET.AI opens up for you the amazing possibilities of artificial intelligence. We provide AI tools and guides to help you learn how to use this technology to achieve maximum productivity! 
 
